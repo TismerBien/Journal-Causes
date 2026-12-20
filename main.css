@@ -1,0 +1,206 @@
+/* =========================================
+   1. PAGE D'ACCUEIL (index.html)
+   ========================================= */
+#body {
+    background-color: rgb(228, 97, 10);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+header {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+#h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #111;
+    margin-top: 0;
+}
+
+#h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #555;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+#but1 {
+    background-color: rgb(237, 21, 21);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    width: 240px;
+    margin: 10px auto;
+}
+
+#but1:hover {
+    background-color: rgb(195, 15, 15);
+}
+
+#but2 {
+    background-color: rgb(237, 21, 21);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    width: 240px;
+    margin: 15px auto 0 auto;
+}
+
+#but2:hover {
+    background-color: rgb(195, 15, 15);
+}
+
+
+/* =========================================
+   2. PAGE HARCÈLEMENT (index2.html)
+   ========================================= */
+#html {
+    background-color: rgb(228, 97, 10);
+}
+
+#body2 {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #222;
+}
+
+#OJ {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #111;
+    margin-top: 0;
+}
+
+#p1 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================
+   3. PAGE RACISME (index3.html)
+   ========================================= */
+#body3 {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #222;
+}
+
+#body3 h1 {
+    text-align: center;
+}
+
+#PO1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    line-height: 1.7;
+    color: #222;
+}
+
+
+/* =========================================
+   4. PAGE CONNEXION (login.html)
+   ========================================= */
+#body-login {
+    background-color: rgb(228, 97, 10);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+#boite-login {
+    max-width: 350px;
+    margin: 80px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+#titre-login {
+    font-size: 22px;
+    color: #111;
+}
+
+#sous-titre-login {
+    font-size: 14px;
+    color: #555;
+}
+
+#champ-pseudo, #champ-mdp {
+    display: block;
+    width: 90%;
+    margin: 12px auto;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#bouton-connexion {
+    background-color: rgb(237, 21, 21);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#bouton-connexion:hover {
+    background-color: rgb(195, 15, 15);
+}
+
+#texte-erreur {
+    color: rgb(237, 21, 21);
+    font-weight: bold;
+    margin-top: 10px;
+}
+#but3{
+    background-color: rgb(237, 21, 21);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    width: 240px;
+    margin: 15px auto 0 auto;
+
+}
+#but3:hover {
+    background-color: rgb(195, 15, 15);
+}
